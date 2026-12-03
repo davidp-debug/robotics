@@ -46,7 +46,7 @@ class Bike extends Vehicle
 }
 
 
-public class bob
+public class VehicleDemo
 {
     public static void main(String a[])
     {
